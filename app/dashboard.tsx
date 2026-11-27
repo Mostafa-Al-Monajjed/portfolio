@@ -112,7 +112,7 @@ const projects: Project[] = [
   {
     title: "Event Platform",
     category: "Next.js",
-    image: "/images/13.png",
+    image: "/images/15.png",
     url: "https://event-platform-pi-umber.vercel.app",
     github: "https://github.com/Mostafa-Al-Monajjed/event-platform.git",
   },
@@ -126,7 +126,7 @@ const projects: Project[] = [
   {
     title: "Weather App",
     category: "Next.js",
-    image: "/images/15.png",
+    image: "/images/13.png",
     url: "https://weatherapp-sepia-mu.vercel.app",
     github: "https://github.com/Mostafa-Al-Monajjed/weather-app.git",
   },
